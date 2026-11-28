@@ -612,6 +612,102 @@
         </node>
       </node>
     </node>
+    <node concept="1qefOq" id="zdAR_hZtHC" role="1SKRRt">
+      <node concept="2Kmyjv" id="zdAR_hYMtN" role="1qenE9">
+        <property role="TrG5h" value="CasaDemo" />
+        <node concept="2Kmyjn" id="zdAR_hYMtO" role="2Kmyj1">
+          <property role="TrG5h" value="Garaje" />
+          <ref role="2Kmyjt" node="zdAR_hYMtP" resolve="Cerrado" />
+          <node concept="2KmylH" id="zdAR_hYMtP" role="2Kmyjp">
+            <property role="TrG5h" value="Cerrado" />
+          </node>
+          <node concept="2KmylH" id="zdAR_hYMtU" role="2Kmyjp">
+            <property role="TrG5h" value="Abierto" />
+          </node>
+          <node concept="2KnuXV" id="zdAR_hYMtQ" role="2KnuXZ">
+            <property role="TrG5h" value="temp" />
+            <property role="2KnuXX" value="36TET21T4jm/celsius" />
+            <node concept="2KnuXS" id="zdAR_hYMtS" role="2KnuXY">
+              <property role="2KnuXT" value="0" />
+              <property role="2KnuXU" value="40" />
+            </node>
+          </node>
+          <node concept="2KmyiA" id="zdAR_hYMtV" role="2Kmyjq">
+            <property role="TrG5h" value="abrir" />
+          </node>
+          <node concept="2KmyiA" id="zdAR_hYMtW" role="2Kmyjq">
+            <property role="TrG5h" value="cerrar" />
+          </node>
+          <node concept="2KmyiA" id="zdAR_hYMtX" role="2Kmyjq">
+            <property role="TrG5h" value="romper" />
+          </node>
+          <node concept="2KmyiC" id="zdAR_hYMtY" role="2Kmyjr">
+            <ref role="2Kmyjk" node="zdAR_hYMtP" resolve="Cerrado" />
+            <ref role="2Kmyjl" node="zdAR_hYMtV" resolve="abrir" />
+            <ref role="2Kmyjm" node="zdAR_hYMtU" resolve="Abierto" />
+          </node>
+          <node concept="2KmyiC" id="zdAR_hYMtZ" role="2Kmyjr">
+            <ref role="2Kmyjk" node="zdAR_hYMtU" resolve="Abierto" />
+            <ref role="2Kmyjl" node="zdAR_hYMtW" resolve="cerrar" />
+            <ref role="2Kmyjm" node="zdAR_hYMtP" resolve="Cerrado" />
+          </node>
+        </node>
+        <node concept="2Kmyjn" id="zdAR_hYMu0" role="2Kmyj1">
+          <property role="TrG5h" value="luz" />
+          <ref role="2Kmyjt" node="zdAR_hYMu1" resolve="Apagada" />
+          <node concept="2KmylH" id="zdAR_hYMu1" role="2Kmyjp">
+            <property role="TrG5h" value="Apagada" />
+          </node>
+          <node concept="2KmylH" id="zdAR_hYMu2" role="2Kmyjp">
+            <property role="TrG5h" value="Encendida" />
+          </node>
+          <node concept="2KmyiA" id="zdAR_hYMu3" role="2Kmyjq">
+            <property role="TrG5h" value="encender" />
+          </node>
+          <node concept="2KmyiA" id="zdAR_hYMu4" role="2Kmyjq">
+            <property role="TrG5h" value="apagado" />
+          </node>
+          <node concept="2KmyiC" id="zdAR_hYMu5" role="2Kmyjr">
+            <ref role="2Kmyjk" node="zdAR_hYMu1" resolve="Apagada" />
+            <ref role="2Kmyjl" node="zdAR_hYMu3" resolve="encender" />
+            <ref role="2Kmyjm" node="zdAR_hYMu2" resolve="Encendida" />
+          </node>
+          <node concept="2KmyiC" id="zdAR_hYMu6" role="2Kmyjr">
+            <ref role="2Kmyjk" node="zdAR_hYMu2" resolve="Encendida" />
+            <ref role="2Kmyjl" node="zdAR_hYMu4" resolve="apagado" />
+            <ref role="2Kmyjm" node="zdAR_hYMu1" resolve="Apagada" />
+          </node>
+        </node>
+        <node concept="2KnvaK" id="zdAR_hZqvT" role="2KnvaS">
+          <property role="TrG5h" value="GarajeEnciendeLuz" />
+          <node concept="2KnusJ" id="zdAR_hZqvU" role="2KnvaM">
+            <ref role="2Knutg" node="zdAR_hYMtO" resolve="Garaje" />
+            <ref role="2Knuth" node="zdAR_hYMtU" resolve="Abierto" />
+          </node>
+          <node concept="2Knvaa" id="zdAR_hZqvV" role="2KnvaN">
+            <ref role="2Knvab" node="zdAR_hYMu0" resolve="luz" />
+            <ref role="2Knvac" node="zdAR_hYMu3" resolve="encender" />
+          </node>
+          <node concept="7CXmI" id="zdAR_hZtHK" role="lGtFl">
+            <node concept="29bkU" id="zdAR_hZtHL" role="7EUXB" />
+          </node>
+        </node>
+        <node concept="2KnvaK" id="zdAR_hZqw5" role="2KnvaS">
+          <property role="TrG5h" value="lUZAbreGaraje" />
+          <node concept="2KnusJ" id="zdAR_hZqw6" role="2KnvaM">
+            <ref role="2Knutg" node="zdAR_hYMu0" resolve="luz" />
+            <ref role="2Knuth" node="zdAR_hYMu2" resolve="Encendida" />
+          </node>
+          <node concept="2Knvaa" id="zdAR_hZqw7" role="2KnvaN">
+            <ref role="2Knvab" node="zdAR_hYMtO" resolve="Garaje" />
+            <ref role="2Knvac" node="zdAR_hYMtV" resolve="abrir" />
+          </node>
+          <node concept="7CXmI" id="zdAR_hZtHM" role="lGtFl">
+            <node concept="29bkU" id="zdAR_hZtHN" role="7EUXB" />
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
 </model>
 
